@@ -1,0 +1,12 @@
+# Secretos y entorno local
+.env
+.venv/
+
+# Archivos generados por Python y pytest
+__pycache__/
+.pytest_cache/
+
+# Archivos generados por PyInstaller
+build/
+dist/
+*.spec
